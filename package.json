@@ -1,10 +1,10 @@
 {
-  "name": "@kydfeng/mcp-server-cex-bn",
+  "name": "@iflow-mcp/kydlikebtc-mcp-server-bn",
   "version": "0.1.2",
   "description": "MCP Server for Binance Spot Trading",
   "type": "module",
   "bin": {
-    "mcp-server-cex-bn": "./build/index.js"
+    "iflow-mcp-kydlikebtc-mcp-server-bn": "./build/index.js"
   },
   "files": [
     "build"
